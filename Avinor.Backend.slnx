@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Avinor.Api/Avinor.Api.csproj" />
+  <Project Path="Avinor.Application/Avinor.Application.csproj" />
+  <Project Path="Avinor.Domain/Avinor.Domain.csproj" />
+  <Project Path="Avinor.Infrastructure/Avinor.Infrastructure.csproj" />
+</Solution>
